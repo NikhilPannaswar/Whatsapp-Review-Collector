@@ -1,0 +1,5 @@
+.\.venv\Scripts\activate  // Activate the Virtual Environment:
+
+.\start_server.bat          // start server
+
+ngrok http 8000             // for transfering server
